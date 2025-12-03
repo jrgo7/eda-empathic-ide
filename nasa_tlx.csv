@@ -1,12 +1,12 @@
-Email,Name,Group,Mental Demand,Physical Demand,Temporal Demand,Performance,Effort,Frustration,Raw Score (Mean)
-aaron_espinosa@dlsu.edu.ph,Aaron Espinosa,Ceci,75,15,90,35,70,85,61.6667
-elo_eborde@dlsu.edu.ph,Elo Eborde,Control,62.5,37.5,17.5,82.5,67.5,42.5,51.6667
-eryn_sy@dlsu.edu.ph,Eryn Sy,Control,22.5,2.5,22.5,100,27.5,2.5,29.5833
-gab_cu@dlsu.edu.ph,Gabriel Cu,Ceci,60,15,10,75,55,15,38.3333
-jasper_geronimo@dlsu.edu.ph,Jasper Geronimo,Ceci,80,40,30,30,80,5,44.1667
-john_kendrick_constantino@dlsu.edu.ph,John Kendrick Constantino,Ceci,35,15,55,70,60,55,48.3333
-john_matthew_uy@dlsu.edu.ph,John Matthew Uy,Control,57.5,22.5,72.5,87.5,67.5,57.5,60.8333
-lucas_stamina@dlsu.edu.ph,Lucas St. Amina,Control,90,5,60,25,70,60,51.6667
-ralph_cedric_chua@dlsu.edu.ph,"Chua, Ralph",Ceci,60,10,65,5,62.5,77.5,46.6667
-roland_esguerra@dlsu.edu.ph,Roland Thomas P. Esquerra III,Control,35,5,75,65,30,30,40
-ryan_josh_suarez@dlsu.edu.ph,Ryan Suarez,Ceci,70,5,95,60,80,35,57.5
+,Group,Mental Demand,Physical Demand,Temporal Demand,Performance,Effort,Frustration,Raw Score (Mean)
+0,Ceci,75.0,15.0,90.0,35.0,70.0,85.0,61.6667
+1,Control,62.5,37.5,17.5,82.5,67.5,42.5,51.6667
+2,Control,22.5,2.5,22.5,100.0,27.5,2.5,29.5833
+3,Ceci,60.0,15.0,10.0,75.0,55.0,15.0,38.3333
+4,Ceci,80.0,40.0,30.0,30.0,80.0,5.0,44.1667
+5,Ceci,35.0,15.0,55.0,70.0,60.0,55.0,48.3333
+6,Control,57.5,22.5,72.5,87.5,67.5,57.5,60.8333
+7,Control,90.0,5.0,60.0,25.0,70.0,60.0,51.6667
+8,Ceci,60.0,10.0,65.0,5.0,62.5,77.5,46.6667
+9,Control,35.0,5.0,75.0,65.0,30.0,30.0,40.0
+10,Ceci,70.0,5.0,95.0,60.0,80.0,35.0,57.5
